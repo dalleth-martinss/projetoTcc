@@ -1,0 +1,10 @@
+spring:
+   data:
+      mongodb:
+         host: localhost
+         port: 27017
+         username: admin
+         password: 1234
+         authentication-database: admin
+         database: devjr_db
+         auto-index-creation: false
